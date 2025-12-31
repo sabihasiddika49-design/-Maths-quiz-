@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Maths Quiz</title>
+<style>
+body { font-family: Arial; text-align:center; background:#f2f2f2; }
+button { padding:10px 20px; font-size:18px; }
+h1 { color:blue; }
+</style>
+</head>
+<body>
+
+<h1>Made by mamon</h1>
+<p>popat ho gya apka</p>
+
+<h2 id="q"></h2>
+<input id="ans" type="number">
+<br><br>
+<button onclick="nextQ()">Next Question</button>
+
+<script>
+let count = 0;
+let a,b;
+
+function nextQ(){
+  if(count>=100){
+    document.getElementById("q").innerHTML="Quiz Finished 🎉";
+    return;
+  }
+  a = Math.floor(Math.random()*50);
+  b = Math.floor(Math.random()*50);
+  document.getElementById("q").innerHTML =
+    "Q"+(count+1)+": "+a+" + "+b+" = ?";
+  document.getElementById("ans").value="";
+  count++;
+}
+nextQ();
+</script>
+
+</body>
+</html>
